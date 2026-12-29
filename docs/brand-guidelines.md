@@ -10,6 +10,8 @@ O texto institucional do PDF do manual de marca (seção "Apresentação da Empr
 
 Toda vez que este documento (ou qualquer copy) precisar descrever "o que a Celer é", usar a formulação acima — nunca a linguagem de "instituição financeira"/"parceiro de investimentos" do PDF. Cores e o conceito "agilidade + sofisticação clássica" do manual continuam 100% válidos — só a descrição textual do negócio está errada.
 
+**Exceção (2026-12-29): a página `/investir`.** A Celer também capta investidores, e o cliente forneceu copy própria para eles. Nessa página, termos como "soluções de investimento" e "carteira de recebíveis" estão corretos e vieram do cliente. As regras acima, e a lista de termos proibidos da seção 2, continuam valendo para a home, que fala com quem antecipa recebíveis.
+
 ## ⚠️ Pivô visual v2 (2026-07-10 — ler antes de implementar UI)
 
 Depois de ver a v1 implementada, o usuário pediu uma correção de rumo visual significativa em relação ao que este documento descrevia originalmente. As seções 3–6 abaixo já foram atualizadas para refletir isso, mas o resumo da mudança:
@@ -224,6 +226,8 @@ O manual oficial define o conceito como fusão de **agilidade moderna** com **so
 | Dado não confirmado | Nunca inventar — usar placeholder explícito | `[prazo de aprovação — confirmar com cliente]` |
 
 **Onde cada caminho vive (revisto em 2026-08-12).** Todo botão de conversão da página — "Antecipar agora" no menu e "Antecipar meus recebíveis" no Hero — aponta para `#formulario`. **O WhatsApp existe num lugar só: o botão flutuante.** Quem for adicionar um CTA novo precisa decidir conscientemente para qual dos dois caminhos ele vai, em vez de copiar o link do vizinho.
+
+**Investidor tem caminho próprio (2026-12-29).** Em `/investir`, o botão "Fale com um especialista" abre o formulário "Investidores" do Tally (`J1L0qz`) na própria página. É separado do formulário da home (`jelVR6`) para que o cliente saiba, já no aviso por e-mail, quem quer investir e quem quer antecipar.
 
 **Dois caminhos de conversão (2026-08-05).** O site passou a ter um formulário de captação qualificada, na seção `#formulario`. Ele coleta nome, CNPJ, empresa, WhatsApp, e-mail e faixa de faturamento anual, todos obrigatórios.
 
