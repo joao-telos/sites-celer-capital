@@ -125,6 +125,12 @@
   */
   --color-gold-dark: #6d4a13;
   --color-cream: #eff1f4; /* cinza muito claro — nome do token ficou de antes, a cor real é mais fria que "creme" */
+  /*
+    celeste: fundo claro da página /investir. O cliente achou a primeira
+    versão "muito branca" e "muito sóbria" (2026-12-29). É o navy-bright bem
+    diluído em branco, não uma cor nova. A home continua no cream.
+  */
+  --color-celeste: #e3ebf8;
   --color-whatsapp: #1da851; /* exceção funcional única — só no CTA final do WhatsApp */
 
   --font-display: "Coolvetica", "Arial Narrow", sans-serif;

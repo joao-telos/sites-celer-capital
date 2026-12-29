@@ -26,5 +26,17 @@ Id `J1L0qz`, "Investidores - Celer Capital". Perguntas e opções vivem no paine
 
 ## Pendências
 
-- **Política de Privacidade.** O texto de autorização do formulário cita uma, e o site não tem essa página.
+- **Política de Privacidade.** O texto de autorização do formulário cita uma, e o site não tem essa página. Em 2026-12-29 ficou decidido deixar assim.
 - Confirmar com um envio de teste que o aviso chega à caixa do cliente.
+
+## Segunda versão (2026-12-29)
+
+O cliente mandou textos novos e pediu a página menos branca, com imagens e mais azul. Referência: c4s.credit/investidores.
+
+Ordem: topo, apresentação, Jornada do Investidor, diferenciais, encerramento, formulário.
+
+- **Topo sem botão.** O cliente riscou o "Entenda como funciona" no rascunho.
+- **Etapa 1 da jornada.** O texto "Conversa inicial e alinhamento de perfil", enviado por escrito, substitui o "Conhecimento do perfil" da imagem.
+- **Apresentação mantida.** "Seja um investidor Celer Capital!" e seus três parágrafos são a copy aprovada da primeira versão. Repetem parte do topo novo; cabe ao cliente decidir se saem. É também onde fica o primeiro botão da página.
+- **Fotos.** São as que o cliente já tinha fornecido para a home. Nenhuma imagem nova entrou.
+- **Os dois botões abrem o mesmo formulário**, no fim da página.

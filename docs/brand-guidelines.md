@@ -12,6 +12,8 @@ Toda vez que este documento (ou qualquer copy) precisar descrever "o que a Celer
 
 **Exceção (2026-12-29): a página `/investir`.** A Celer também capta investidores, e o cliente forneceu copy própria para eles. Nessa página, termos como "soluções de investimento" e "carteira de recebíveis" estão corretos e vieram do cliente. As regras acima, e a lista de termos proibidos da seção 2, continuam valendo para a home, que fala com quem antecipa recebíveis.
 
+**`/investir` também tem visual próprio.** O cliente achou a primeira versão "muito branca" e "muito sóbria" e pediu mais azul e imagens, com a C4S como referência. Por isso a página não segue o fundo único claro da home: alterna blocos navy com foto e blocos em `--color-celeste` (#E3EBF8, o navy-bright diluído). As fotos escuras usam `FotoAzul`, que pinta a imagem com o azul do fundo. O contraste foi medido de 320 a 1920px: no pior ponto, 4,7:1 em texto normal e 3,8:1 no título grande. **Quem trocar uma foto precisa medir de novo.**
+
 ## ⚠️ Pivô visual v2 (2026-07-10 — ler antes de implementar UI)
 
 Depois de ver a v1 implementada, o usuário pediu uma correção de rumo visual significativa em relação ao que este documento descrevia originalmente. As seções 3–6 abaixo já foram atualizadas para refletir isso, mas o resumo da mudança:
