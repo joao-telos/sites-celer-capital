@@ -1,6 +1,5 @@
 "use client";
 
-import { FotoAzul } from "@/components/ui/foto-azul";
 import {
   GradientBackground,
   HERO_GRADIENT,
@@ -32,9 +31,11 @@ const ETAPAS = [
 ];
 
 /*
-  A estrada com rastro de luz é a jornada, e a linha dourada que liga as
-  etapas se desenha quando a seção entra na tela, na mesma direção. É a única
-  animação da página.
+  Fundo só com o azul da marca, sem foto: pedido do cliente (2026-12-29). A
+  versão anterior tinha a estrada de Celeridade atrás do texto.
+
+  A linha dourada que liga as etapas se desenha quando a seção entra na tela.
+  É a única animação da página.
 
   As etapas em si nunca ficam escondidas: só a linha se move.
 */
@@ -49,12 +50,6 @@ export function Jornada() {
       className="relative isolate overflow-hidden px-6 py-20 sm:px-10 lg:py-28"
     >
       <GradientBackground gradient={HERO_GRADIENT} />
-      <FotoAzul
-        src="/fotos/celeridade.webp"
-        sizes="100vw"
-        className="object-[50%_22%] opacity-70 brightness-[0.55]"
-      />
-      <div aria-hidden="true" className="absolute inset-0 bg-navy/30" />
 
       <div className="relative z-10 mx-auto max-w-7xl">
         <h2 className="font-heading text-h2 font-bold text-white">

@@ -38,5 +38,6 @@ Ordem: topo, apresentação, Jornada do Investidor, diferenciais, encerramento, 
 - **Topo sem botão.** O cliente riscou o "Entenda como funciona" no rascunho.
 - **Etapa 1 da jornada.** O texto "Conversa inicial e alinhamento de perfil", enviado por escrito, substitui o "Conhecimento do perfil" da imagem.
 - **Apresentação mantida.** "Seja um investidor Celer Capital!" e seus três parágrafos são a copy aprovada da primeira versão. Repetem parte do topo novo; cabe ao cliente decidir se saem. É também onde fica o primeiro botão da página.
+- **Jornada sem foto.** Chegou a ir ao ar com a estrada de Celeridade ao fundo; o cliente pediu só o azul.
 - **Fotos.** São as que o cliente já tinha fornecido para a home. Nenhuma imagem nova entrou.
 - **Os dois botões abrem o mesmo formulário**, no fim da página.

@@ -15,9 +15,8 @@ interface FotoAzulProps {
  * Foto de fundo pintada com o azul da seção.
  *
  * O `luminosity` aproveita só o claro e escuro da foto e tira a cor do que
- * está atrás. É o véu de marca do manual feito de outro jeito: a rodovia
- * vermelha de Celeridade vira uma estrada de luz azul, em vez de vermelho
- * escurecido.
+ * está atrás. É o véu de marca do manual feito de outro jeito: nenhuma cor
+ * de fora da paleta sobra na foto, nem escurecida.
  *
  * Quem calibra o contraste do texto é a opacidade passada em `className`. A
  * seção precisa ser `relative isolate` e ter o fundo escuro nela mesma ou
