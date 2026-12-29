@@ -18,6 +18,9 @@ const PILARES = [
 
   A foto ocupa a metade direita e some em direção ao texto. No celular não
   há metade livre, então ela vira fundo inteiro e bem mais apagada.
+
+  A mesa e os papéis são quase brancos. Com a foto mais forte (0.75), eles
+  estouravam num azul claro, e o cliente pediu para suavizar (2026-12-29).
 */
 export function Topo() {
   return (
@@ -28,7 +31,7 @@ export function Topo() {
           src="/fotos/parceria.webp"
           sizes="(min-width: 1024px) 58vw, 100vw"
           carregarJa
-          className="object-[50%_30%] opacity-45 brightness-[0.45] lg:[mask-image:linear-gradient(to_right,transparent_8%,black_60%)] lg:opacity-75 lg:brightness-75"
+          className="object-[50%_30%] opacity-45 brightness-[0.45] lg:[mask-image:linear-gradient(to_right,transparent_8%,black_60%)] lg:opacity-55 lg:brightness-[0.6]"
         />
       </div>
       {/* A navbar é transparente no topo e tem texto branco: sem isto, a

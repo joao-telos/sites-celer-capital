@@ -45,14 +45,18 @@ export function Processo() {
         </Reveal>
 
         <div className="grid gap-10 lg:grid-cols-[1fr_22rem] lg:items-start lg:gap-14">
-          <ol className="relative flex flex-col">
-            <div
-              aria-hidden="true"
-              className="absolute top-6 bottom-6 left-6 w-px bg-gold/30"
-            />
+          <ol className="flex flex-col">
             {STEPS.map((step, i) => (
               <Reveal key={step.title} delay={i * 0.1}>
-                <li className="grid grid-cols-[48px_1fr] gap-6 pb-11 last:pb-0 sm:gap-7">
+                <li className="relative grid grid-cols-[48px_1fr] gap-6 pb-11 last:pb-0 sm:gap-7">
+                  {/* Um trecho por etapa, até o próximo círculo. Uma linha
+                      única na lista toda sobrava embaixo do último número. */}
+                  {i < STEPS.length - 1 && (
+                    <span
+                      aria-hidden="true"
+                      className="absolute top-12 bottom-0 left-6 w-px bg-gold/30"
+                    />
+                  )}
                   <span className="font-heading relative z-10 flex size-12 shrink-0 items-center justify-center rounded-full border-2 border-gold bg-white text-2xl font-bold text-gold-dark shadow-sm">
                     {i + 1}
                   </span>

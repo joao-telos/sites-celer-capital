@@ -13,7 +13,7 @@ import { SOBRE_BOX_GRADIENT } from "@/components/ui/gradient-background";
 const DIFERENCIAIS = [
   {
     icon: Percent,
-    titulo: "Remuneração referenciada ao CDI",
+    titulo: "Remuneração pré-fixada",
     texto:
       "Condições de remuneração definidas contratualmente, conforme as características de cada investimento.",
   },
