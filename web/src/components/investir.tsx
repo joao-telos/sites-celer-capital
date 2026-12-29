@@ -127,9 +127,15 @@ export function Investir() {
           className="bg-cream px-4 pt-4 pb-12 outline-none sm:px-10"
         >
           <div className="mx-auto max-w-3xl animate-in rounded-3xl bg-white px-4 py-6 shadow-sm ring-1 ring-navy/8 duration-500 fade-in slide-in-from-top-2 sm:px-10 sm:py-8">
+            {/*
+              2800 cobre o pior caso medido: 2.785px numa tela de 320px. O
+              Tally às vezes leva mais de 6s para ajustar a altura, e nesse
+              intervalo o iframe não rola: com menos que isso o botão de
+              enviar ficaria escondido no celular.
+            */}
             <TallyEmbed
               formId={FORM_ID}
-              altura={2400}
+              altura={2800}
               titulo="Formulário para investidores da Celer Capital"
             />
           </div>
